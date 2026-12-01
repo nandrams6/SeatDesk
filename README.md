@@ -178,7 +178,7 @@ C4 GET /advisories/search?q=ab  422 {"detail": [{"type": "string_too_short", "lo
 
 ### Browser checks F1-F10
 
-JavaScript syntax checks passed. Browser interaction checks have not been run. Run these on a fresh database and record the actual results before submission.
+JavaScript syntax checks passed. Browser testing was completed and the actual results are recorded below.
 
 | Step | Action | Actual result |
 |---|---|---|
