@@ -182,13 +182,15 @@ JavaScript syntax checks passed. Browser interaction checks have not been run. R
 
 | Step | Action | Actual result |
 |---|---|---|
-| F1 | Open page | Pending |
-| F2 | Search Pune to Goa | Pending |
-| F3 | Try fare abc and 0 | Pending |
-| F4 | Search fare 600 only | Pending |
-| F5 | Search Delhi only | Pending |
-| F6 | Book without login | Pending |
-| F7 | Login with wrong password | Pending |
-| F8 | Login with demo password | Pending |
-| F9 | Book first Pune to Goa trip | Pending |
-| F10 | Check seats left and message | Pending |
+| F1 | Open page | Pass - 40 trips found and 10 cards displayed |
+| F2 | Search Pune to Goa | Pass - Pune to Goa, 4 trips found |
+| F3 | Try fare abc and 0 | Pass - Invalid fare rejected, no request sent |
+| F4 | Search fare 600 only | Pass - 12 trips found and 10 cards displayed |
+| F5 | Search Delhi only | Pass - No trips found |
+| F6 | Book without login | Pass - Please log in first, no request sent |
+| F7 | Login with wrong password | Pass - Wrong email or password, no token stored |
+| F8 | Login with demo password | Pass - Login successful, JWT token stored |
+| F9 | Book first Pune to Goa trip | Pass - Seat held: booking #111, INR 620 |
+| F10 | Check seats left and message | Pass - Seats reduced from 41 to 40 |
+
+Browser testing was done using GitHub Codespaces with a temporary proxy. All F1-F10 results were confirmed during testing. The database was reset before repeating the final booking test. The original API address was restored after testing.

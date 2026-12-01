@@ -4,3 +4,6 @@ notifications.log
 __pycache__/
 .venv/
 seed.json
+
+SeatDesk.zip
+seed.json
